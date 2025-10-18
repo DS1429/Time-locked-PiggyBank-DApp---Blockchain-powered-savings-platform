@@ -1,9 +1,13 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "framework": "vite",
+  "devCommand": "npm run dev",
   "installCommand": "npm install",
-  "env": {
-    "VITE_CONTRACT_ADDRESS": "@contract_address"
-  }
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
